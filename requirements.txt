@@ -1,0 +1,9 @@
+# Recorded training environment: Python 3.13.18, CPU
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+matplotlib==3.10.0
+scikit-learn==1.8.0
+tensorflow==2.21.0
+keras==3.13.2
+joblib==1.6.0
